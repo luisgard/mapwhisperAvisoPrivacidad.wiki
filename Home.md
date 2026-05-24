@@ -184,9 +184,6 @@ This Privacy Policy may be updated occasionally.
 Any important updates may be reflected through a revised update date within this document.
 </p>
 
-<hr>
-
-
 </div>
 
 </body>
